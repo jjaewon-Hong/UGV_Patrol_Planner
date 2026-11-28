@@ -7,8 +7,9 @@
 ![C++17](https://img.shields.io/badge/C%2B%2B17-rclcpp-00599C?logo=cplusplus&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-DeepLabV3-EE4C2C?logo=pytorch&logoColor=white)
 
-고도가 있는 지형에서 무인 지상 차량(UGV)이 순찰 지점을 고르게 돌도록 경로를 계획하는 ROS 2 제어기입니다. **[▶ 웹 데모](https://jjaewon-hong.github.io/UGV_Patrol_Planner/)**에서 설치 없이 돌려 볼 수 있습니다.
+[▶ 웹 데모 바로가기](https://jjaewon-hong.github.io/UGV_Patrol_Planner/)
 
+고도가 있는 지형에서 무인 지상 차량(UGV)이 순찰 지점을 고르게 돌도록 경로를 계획하는 ROS 2 제어기입니다. 
 **핵심:** UGV는 장애물과 오를 수 있는 최대 경사(캠퍼스 지도에서 15°)보다 가파른 비탈을 지나가지 않고, 등록된 순찰 지점을 가장 오래 비워 둔 곳부터 반복해서 돕니다. 지점 사이는 A\*가 거리와 경사를 함께 따진 최소 비용 경로로 이어서, 최단 거리보다 완만한 길을 고를 수 있습니다. 길이 막히면 다시 계획하고, 배터리가 모자라기 전에 기지로 돌아옵니다.
 
 지도는 **영남대 경산캠퍼스 항공사진에서 딥러닝으로 찾은 장애물**과 실제 고도 자료로 만들었고, 제어기는 Python과 C++ 두 가지로 구현했습니다.
